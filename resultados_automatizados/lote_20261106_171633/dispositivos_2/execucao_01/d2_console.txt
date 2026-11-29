@@ -1,0 +1,5 @@
+
+--- dispositivos ativos (1) ---
+d1                 192.168.0.17    web:8000  ttl_restante=30s
+
+--- dispositivos ativos (0) ---

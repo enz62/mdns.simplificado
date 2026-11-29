@@ -1,0 +1,32 @@
+
+--- dispositivos ativos (1) ---
+d1                 192.168.0.17    web:8000  ttl_restante=30s
+
+--- dispositivos ativos (2) ---
+d1                 192.168.0.17    web:8000  ttl_restante=30s
+d2                 192.168.0.17    impressora:8000  ttl_restante=30s
+
+--- dispositivos ativos (3) ---
+d1                 192.168.0.17    web:8000  ttl_restante=30s
+d2                 192.168.0.17    impressora:8000  ttl_restante=29s
+d3                 192.168.0.17    web:8000  ttl_restante=30s
+
+--- dispositivos ativos (4) ---
+d1                 192.168.0.17    web:8000  ttl_restante=30s
+d2                 192.168.0.17    impressora:8000  ttl_restante=30s
+d3                 192.168.0.17    web:8000  ttl_restante=30s
+d4                 192.168.0.17    impressora:8000  ttl_restante=30s
+
+--- dispositivos ativos (3) ---
+d2                 192.168.0.17    impressora:8000  ttl_restante=0s
+d3                 192.168.0.17    web:8000  ttl_restante=1s
+d4                 192.168.0.17    impressora:8000  ttl_restante=1s
+
+--- dispositivos ativos (2) ---
+d3                 192.168.0.17    web:8000  ttl_restante=0s
+d4                 192.168.0.17    impressora:8000  ttl_restante=1s
+
+--- dispositivos ativos (1) ---
+d4                 192.168.0.17    impressora:8000  ttl_restante=0s
+
+--- dispositivos ativos (0) ---
